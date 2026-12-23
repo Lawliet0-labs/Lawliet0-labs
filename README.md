@@ -74,10 +74,10 @@ I practice on [TryHackMe](https://tryhackme.com/p/Lawliet0), PortSwigger Web Sec
 [Read a sample phishing incident report →](https://github.com/Lawliet0-labs/PhishLens-AI#sample-assessment)
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning-sm.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning.png">
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning-sm.gif">
-  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning.gif" width="1200" alt="09 · Currently studying — eCPPT and eCIR through INE, Advanced Diploma in Cyber Defense (ADCD), and Red Team Ops I and II through Zero-Point Security.">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning-sm.png?v=9ebddda2">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning.png?v=9ebddda2">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning-sm.gif?v=9ebddda2">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning.gif?v=9ebddda2" width="1200" alt="09 · Currently pursuing — eCPPT and eCIR through INE, Advanced Diploma in Cyber Defense (ADCD), and Red Team Ops I and II through Zero-Point Security.">
 </picture>
 
 <picture>
