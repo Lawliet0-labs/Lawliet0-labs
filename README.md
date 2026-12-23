@@ -58,20 +58,20 @@ I practice on [TryHackMe](https://tryhackme.com/p/Lawliet0), PortSwigger Web Sec
 </picture>
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certs-sm.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certs.png">
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certs-sm.gif">
-  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certs.gif" width="1200" alt="06 · Certifications — CompTIA Security+, C3SA from CyberWarFare Labs, Ethical Hacking and Penetration Testing from CappricioSec University. 07 · Milestones — Scored 814/900 on Security+ and built PhishLens AI with my hackathon team.">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications.gif" width="1200" alt="06 · Certifications — CompTIA Security+ (814/900), C3SA from CyberWarFare Labs, Ethical Hacking and Penetration Testing from CappricioSec University. 07 · Milestones, in progress — I’m developing lab projects and tools to trace security alerts back to the log entries that triggered them.">
 </picture>
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing-sm.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing.png">
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing-sm.gif">
-  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing.gif" width="1200" alt="08 · My Cheese CTF walkthrough on Medium. I use screenshots to explain how a web application finding led to a question about Linux file permissions.">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports.gif" width="1200" alt="08 · Reports — I write incident reports that explain what happened, cite the evidence and suggest what to check next.">
 </picture>
 
-[Read the Cheese CTF walkthrough on Medium →](https://medium.com/@ashwanth.7356/cheese-ctf-detailed-walkthrough-da26d666a2f7)
+[Read a sample phishing incident report →](https://github.com/Lawliet0-labs/PhishLens-AI#sample-assessment)
 
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning-sm.png">
