@@ -41,12 +41,12 @@ I practice on [TryHackMe](https://tryhackme.com/p/Lawliet0), PortSwigger Web Sec
   <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/skills.gif" width="1200" alt="03 · Technical skills — Web and API security, log analysis, threat detection and incident reporting. 04 · Tools and platforms — Splunk, Wazuh, TryHackMe, PortSwigger Web Security Academy and Blue Team Labs.">
 </picture>
 
-<a href="https://github.com/Lawliet0-labs/PhishLens-AI"><picture>
+<picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/phishlens-sm.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/phishlens.png">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/phishlens-sm.gif">
-  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/phishlens.gif" width="1200" alt="05a · Open PhishLens AI — Our four-person team built a Python and Flask email analyzer in 24 hours. It explains a risk score out of 10, suggests next steps and drafts an incident report for review.">
-</picture></a>
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/phishlens.gif" width="1200" alt="05a · PhishLens AI — Our four-person team built a Python and Flask email analyzer in 24 hours. It explains a risk score out of 10, suggests next steps and drafts an incident report for review.">
+</picture>
 
 [Explore PhishLens AI and see a sample report →](https://github.com/Lawliet0-labs/PhishLens-AI)
 
@@ -64,12 +64,12 @@ I practice on [TryHackMe](https://tryhackme.com/p/Lawliet0), PortSwigger Web Sec
   <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certs.gif" width="1200" alt="06 · Certifications — CompTIA Security+, C3SA from CyberWarFare Labs, Ethical Hacking and Penetration Testing from CappricioSec University. 07 · Milestones — Scored 814/900 on Security+ and built PhishLens AI with my hackathon team.">
 </picture>
 
-<a href="https://medium.com/@ashwanth.7356/cheese-ctf-detailed-walkthrough-da26d666a2f7"><picture>
+<picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing-sm.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing.png">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing-sm.gif">
-  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing.gif" width="1200" alt="08 · Read my Cheese CTF walkthrough on Medium. I use screenshots to explain how a web application finding led to a question about Linux file permissions.">
-</picture></a>
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing.gif" width="1200" alt="08 · My Cheese CTF walkthrough on Medium. I use screenshots to explain how a web application finding led to a question about Linux file permissions.">
+</picture>
 
 [Read the Cheese CTF walkthrough on Medium →](https://medium.com/@ashwanth.7356/cheese-ctf-detailed-walkthrough-da26d666a2f7)
 
