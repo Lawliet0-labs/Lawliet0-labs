@@ -1,0 +1,43 @@
+![Lawliet0 · Security Researcher](./profile.svg)
+
+I study how web apps and APIs decide **what a signed-in user is allowed to do**. I practice in PortSwigger Web Security Academy and TryHackMe labs, then write about the evidence behind my findings.
+
+**CompTIA Security+** &nbsp;·&nbsp; [TryHackMe](https://tryhackme.com/p/Lawliet0) &nbsp;·&nbsp; [Medium](https://medium.com/@ashwanth.7356)
+
+## Selected work
+
+### Phish-Lens AI
+
+**What makes this email suspicious, and what should I do next?** During a 24-hour hackathon, three teammates and I built Phish-Lens to answer both questions.
+
+Our Python and Flask app explains the warning signs behind a risk score out of 10, suggests a next step and can draft an incident report for review.
+
+<details>
+<summary><strong>See an example assessment</strong></summary>
+
+Imagine an email says access to your payslip expires tonight. The sender appears to be your payroll team, but the link leads to an unfamiliar domain.
+
+| Observation | Why it matters |
+| --- | --- |
+| The link leads outside the usual payroll portal. | The familiar display name doesn’t explain why the link goes to another site. |
+| The message sets a same-day deadline. | The pressure to act quickly makes it easier to skip verification. |
+
+**Suggested action** — Open the payroll portal from a saved bookmark and confirm the message with HR through a known channel.
+
+*This fictional example illustrates the reasoning behind a report. A risk score alone cannot establish whether an email is safe.*
+
+</details>
+
+### Cheese CTF · TryHackMe
+
+Who could change the files that controlled access to a Linux account? In my walkthrough, I use screenshots to show why that question mattered after the initial web application finding.
+
+[Read the walkthrough on Medium →](https://medium.com/@ashwanth.7356/cheese-ctf-detailed-walkthrough-da26d666a2f7)
+
+### Wazuh home lab · In progress
+
+I’m setting up Wazuh on Ubuntu to study Windows and Linux security events. My first goal is to follow a failed sign-in from the original log entry to a dashboard alert and write a triage note another analyst can use.
+
+---
+
+**Open to penetration testing and offensive security roles across India.**
