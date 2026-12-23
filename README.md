@@ -3,9 +3,26 @@
   <img src="./nightfall.gif" width="1200" alt="Lawliet0 · Security Researcher — a moonlit city beneath a crimson sky">
 </picture>
 
-I study how web apps and APIs decide **what a signed-in user is allowed to do**. I practice in PortSwigger Web Security Academy and TryHackMe labs, then write about the evidence behind my findings.
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/whoami-mobile.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/whoami.png">
+  <source media="(max-width: 640px)" srcset="./assets/whoami-mobile.gif">
+  <img src="./assets/whoami.gif" width="1200" alt="01 · whoami — Aswanth S, Kerala, India. Security Researcher · Pentester · Ethical Hacking · Threat Analysis. Bachelor of Computer Applications (BCA).">
+</picture>
 
-**CompTIA Security+** &nbsp;·&nbsp; [TryHackMe](https://tryhackme.com/p/Lawliet0) &nbsp;·&nbsp; [Medium](https://medium.com/@ashwanth.7356)
+## About me
+
+I’m **Aswanth S**, a cybersecurity practitioner from **Kerala, India**, working towards a career as a **penetration tester and threat researcher**. When I study a vulnerability, I want to understand why it exists, how someone could exploit it, and how defenders could detect and prevent the attack.
+
+I earned **CompTIA Security+** with a score of **814/900**. I also hold **C3SA** from CyberWarFare Labs and a certification in **Ethical Hacking and Penetration Testing** from CappricioSec University.
+
+I’m currently pursuing **eCPPT** and **eCIR** through INE, an **Advanced Diploma in Cyber Defense (ADCD)**, and **Red Team Ops I & II** through Zero-Point Security.
+
+I maintain two home labs. In my **offensive lab**, I research new tools and explore exploitation techniques in a controlled environment. In my **defensive lab**, I use **Splunk and Wazuh** to analyze logs, detect threats, investigate alerts, and write incident reports. I’ll share projects from both labs here soon.
+
+I practice on [TryHackMe](https://tryhackme.com/p/Lawliet0), PortSwigger Web Security Academy, and Blue Team Labs. In my [articles and walkthroughs on Medium](https://medium.com/@ashwanth.7356), I break complex topics into simple steps and explain how each technique works and why it matters.
+
+> **Driven by curiosity. Grounded in practice. Committed to continuous learning.**
 
 ## Selected work
 
