@@ -1,4 +1,7 @@
-![Lawliet0 · Security Researcher](./profile.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./nightfall.png">
+  <img src="./nightfall.gif" width="1200" alt="Lawliet0 · Security Researcher — a moonlit city beneath a crimson sky">
+</picture>
 
 I study how web apps and APIs decide **what a signed-in user is allowed to do**. I practice in PortSwigger Web Security Academy and TryHackMe labs, then write about the evidence behind my findings.
 
