@@ -1,16 +1,24 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./nightfall.png">
-  <img src="./nightfall.gif" width="1200" alt="Lawliet0 · Security Researcher — a moonlit city beneath a crimson sky">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/header.png">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/header.gif" width="1200" alt="Lawliet0 · Security Researcher — a moonlit city beneath a crimson sky">
 </picture>
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/whoami-mobile.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/whoami.png">
-  <source media="(max-width: 640px)" srcset="./assets/whoami-mobile.gif">
-  <img src="./assets/whoami.gif" width="1200" alt="01 · whoami — Aswanth S, Kerala, India. Security Researcher · Pentester · Ethical Hacking · Threat Analysis. Bachelor of Computer Applications (BCA).">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/identity-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/identity.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/identity-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/identity.gif" width="1200" alt="01 · whoami — Aswanth S, Kerala, India. Security Researcher · Pentester · Ethical Hacking · Threat Analysis. Bachelor of Computer Applications (BCA).">
 </picture>
 
-## About me
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/focus-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/focus.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/focus-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/focus.gif" width="1200" alt="02 · What I do — I study how web applications and APIs control access. In my home labs, I explore why vulnerabilities arise and how defenders can detect and prevent attacks.">
+</picture>
+
+<details>
+<summary><strong>About myself</strong></summary>
 
 I’m **Aswanth S**, a cybersecurity practitioner from **Kerala, India**, working towards a career as a **penetration tester and threat researcher**. When I study a vulnerability, I want to understand why it exists, how someone could exploit it, and how defenders could detect and prevent the attack.
 
@@ -24,40 +32,63 @@ I practice on [TryHackMe](https://tryhackme.com/p/Lawliet0), PortSwigger Web Sec
 
 > **Driven by curiosity. Grounded in practice. Committed to continuous learning.**
 
-## Selected work
-
-### Phish-Lens AI
-
-**What makes this email suspicious, and what should I do next?** During a 24-hour hackathon, three teammates and I built Phish-Lens to answer both questions.
-
-Our Python and Flask app explains the warning signs behind a risk score out of 10, suggests a next step and can draft an incident report for review.
-
-<details>
-<summary><strong>See an example assessment</strong></summary>
-
-Imagine an email says access to your payslip expires tonight. The sender appears to be your payroll team, but the link leads to an unfamiliar domain.
-
-| Observation | Why it matters |
-| --- | --- |
-| The link leads outside the usual payroll portal. | The familiar display name doesn’t explain why the link goes to another site. |
-| The message sets a same-day deadline. | The pressure to act quickly makes it easier to skip verification. |
-
-**Suggested action** — Open the payroll portal from a saved bookmark and confirm the message with HR through a known channel.
-
-*This fictional example illustrates the reasoning behind a report. A risk score alone cannot establish whether an email is safe.*
-
 </details>
 
-### Cheese CTF · TryHackMe
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/skills-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/skills.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/skills-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/skills.gif" width="1200" alt="03 · Technical skills — Web and API security, log analysis, threat detection and incident reporting. 04 · Tools and platforms — Splunk, Wazuh, TryHackMe, PortSwigger Web Security Academy and Blue Team Labs.">
+</picture>
 
-Who could change the files that controlled access to a Linux account? In my walkthrough, I use screenshots to show why that question mattered after the initial web application finding.
+<a href="https://github.com/Lawliet0-labs/PhishLens-AI"><picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/phishlens-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/phishlens.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/phishlens-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/phishlens.gif" width="1200" alt="05a · Open PhishLens AI — Our four-person team built a Python and Flask email analyzer in 24 hours. It explains a risk score out of 10, suggests next steps and drafts an incident report for review.">
+</picture></a>
 
-[Read the walkthrough on Medium →](https://medium.com/@ashwanth.7356/cheese-ctf-detailed-walkthrough-da26d666a2f7)
+[Explore PhishLens AI and see a sample report →](https://github.com/Lawliet0-labs/PhishLens-AI)
 
-### Wazuh home lab · In progress
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/wazuh-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/wazuh.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/wazuh-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/wazuh.gif" width="1200" alt="05b · Wazuh home lab, in progress — I’m setting up Wazuh on Ubuntu to trace a failed sign-in from a Windows or Linux log to a dashboard alert and write a triage note.">
+</picture>
 
-I’m setting up Wazuh on Ubuntu to study Windows and Linux security events. My first goal is to follow a failed sign-in from the original log entry to a dashboard alert and write a triage note another analyst can use.
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certs-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certs.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certs-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certs.gif" width="1200" alt="06 · Certifications — CompTIA Security+, C3SA from CyberWarFare Labs, Ethical Hacking and Penetration Testing from CappricioSec University. 07 · Milestones — Scored 814/900 on Security+ and built PhishLens AI with my hackathon team.">
+</picture>
 
----
+<a href="https://medium.com/@ashwanth.7356/cheese-ctf-detailed-walkthrough-da26d666a2f7"><picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/writing.gif" width="1200" alt="08 · Read my Cheese CTF walkthrough on Medium. I use screenshots to explain how a web application finding led to a question about Linux file permissions.">
+</picture></a>
 
-**Open to penetration testing and offensive security roles across India.**
+[Read the Cheese CTF walkthrough on Medium →](https://medium.com/@ashwanth.7356/cheese-ctf-detailed-walkthrough-da26d666a2f7)
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning.gif" width="1200" alt="09 · Currently studying — eCPPT and eCIR through INE, Advanced Diploma in Cyber Defense (ADCD), and Red Team Ops I and II through Zero-Point Security.">
+</picture>
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/connect-sm.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/connect.png">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/connect-sm.gif">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/connect.gif" width="1200" alt="10 · Connect with me — I’m open to penetration testing and offensive security roles across India.">
+</picture>
+
+<p align="center">
+  <a href="https://tryhackme.com/p/Lawliet0"><strong>TryHackMe</strong></a> &nbsp; · &nbsp;
+  <a href="https://medium.com/@ashwanth.7356"><strong>Medium</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Lawliet0-labs/PhishLens-AI"><strong>PhishLens AI</strong></a>
+</p>
