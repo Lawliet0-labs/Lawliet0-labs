@@ -58,20 +58,20 @@ I practice on [TryHackMe](https://tryhackme.com/p/Lawliet0), PortSwigger Web Sec
 </picture>
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications-sm.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications.png">
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications-sm.gif">
-  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications.gif" width="1200" alt="06 · Certifications — CompTIA Security+ (814/900), C3SA from CyberWarFare Labs, Ethical Hacking and Penetration Testing from CappricioSec University. 07 · Milestones, in progress — I’m developing lab projects and tools to trace security alerts back to the log entries that triggered them.">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications-sm.png?v=46b1d1dc">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications.png?v=46b1d1dc">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications-sm.gif?v=46b1d1dc">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/certifications.gif?v=46b1d1dc" width="1200" alt="06 · Certifications — CompTIA Security+ (814/900), C3SA from CyberWarFare Labs, Ethical Hacking and Penetration Testing from CappricioSec University. 07 · Milestones · Will be updated — I’m developing lab projects and tools to trace security alerts back to the log entries that triggered them.">
 </picture>
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports-sm.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports.png">
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports-sm.gif">
-  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports.gif" width="1200" alt="08 · Reports — I write incident reports that explain what happened, cite the evidence and suggest what to check next.">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports-sm.png?v=46b1d1dc">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports.png?v=46b1d1dc">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports-sm.gif?v=46b1d1dc">
+  <img src="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/reports.gif?v=46b1d1dc" width="1200" alt="08 · Outlines">
 </picture>
 
-[Read a sample phishing incident report →](https://github.com/Lawliet0-labs/PhishLens-AI#sample-assessment)
+[Reports](https://github.com/Lawliet0-labs/PhishLens-AI#sample-assessment)
 
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Lawliet0-labs/Lawliet0-labs/profile-media/learning-sm.png?v=9ebddda2">
