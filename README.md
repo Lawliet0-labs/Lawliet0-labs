@@ -90,5 +90,5 @@ I practice on [TryHackMe](https://tryhackme.com/p/Lawliet0), PortSwigger Web Sec
 <p align="center">
   <a href="https://tryhackme.com/p/Lawliet0"><strong>TryHackMe</strong></a> &nbsp; · &nbsp;
   <a href="https://medium.com/@ashwanth.7356"><strong>Medium</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Lawliet0-labs/PhishLens-AI"><strong>PhishLens AI</strong></a>
+  <a href="https://www.linkedin.com/in/aswanth-s-077007185"><strong>LinkedIn</strong></a>
 </p>
